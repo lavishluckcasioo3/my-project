@@ -1,0 +1,43 @@
+name: router_manager_app
+description: Universal Router Manager - Manage your router from your phone
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  provider: ^6.1.1
+  dio: ^5.4.0
+  dio_cookie_manager: ^3.1.1
+  cookie_jar: ^4.0.8
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  flutter_secure_storage: ^9.0.0
+  html: ^0.15.4
+  network_info_plus: ^5.0.3
+  permission_handler: ^11.1.0
+  connectivity_plus: ^5.0.2
+  animate_do: ^3.3.3
+  shimmer: ^3.0.0
+  fluttertoast: ^8.2.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/brands/
+    - assets/images/icons/
+    - assets/images/backgrounds/
+    - assets/animations/
+    - assets/fonts/
